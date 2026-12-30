@@ -13,5 +13,16 @@
   },
   "dependencies": {
     "express": "^5.3.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Swaroop-Thorat/NODE_ASSIGNMENT-express-library-api-task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Swaroop-Thorat/NODE_ASSIGNMENT-express-library-api-task/issues"
+  },
+  "homepage": "https://github.com/Swaroop-Thorat/NODE_ASSIGNMENT-express-library-api-task#readme"
 }
