@@ -5,6 +5,9 @@ const app=express()
 app.use(express.json())
 
 const bookRoutes=require('./routes/bookRoutes')
+const logger=require('./middleware/logger')
+
+app.use(logger)
 
 app.get('/',(req,res)=>{
     res.send("Welcome to the Book Server");

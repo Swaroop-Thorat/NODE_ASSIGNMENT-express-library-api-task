@@ -2,6 +2,7 @@
 const express=require('express')
 const router=express.Router()
 const { books }=require('../data/books.js')
+const validateBook = require('../middleware/validateBook')
 
 
 router.get('/',(req,res)=>{
@@ -29,7 +30,7 @@ router.get('/:id',(req,res)=>{
     res.status(200).json(book)
 })
 
-router.post('/',(req,res)=>{
+router.post('/',validateBook,(req,res)=>{
     const {title,author,year} = req.body
     if(!title || !author || !year){
         return res.status(400).json({"error":"Invalid Input"})
@@ -41,7 +42,7 @@ router.post('/',(req,res)=>{
     res.status(201).json({"Message":"Book Created","Record":books})
 })
 
-router.put('/:id',(req,res)=>{
+router.put('/:id',validateBook,(req,res)=>{
     const id=parseInt(req.params.id)
     const {title,author,year} = req.body
 
